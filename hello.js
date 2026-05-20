@@ -1,0 +1,1 @@
+console.log("Aryan is a good boy")
